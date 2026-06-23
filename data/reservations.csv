@@ -1,0 +1,2 @@
+BookingId,Type,Name,Age,Gender,Phone,Email,Source,Destination,Date,Seat,Fare,Status,BookingTime
+ORS20260623212629911,FLIGHT,Krishna Singh,16,Male,7356548329,smdnbfwe@gmail.com,Mumbai ,Munich,2026-07-10,WINDOW,4200.0,CONFIRMED,2026-06-23T21:26:29.389539
